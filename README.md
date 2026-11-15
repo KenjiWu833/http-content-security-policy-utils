@@ -36,3 +36,10 @@ Directive names are case-insensitive per the specification, but source expressio
 - A directive with no sources maps to an empty list.
 - `serialize_csp` round-trips the canonical form produced by `parse_csp`.
 - No third-party dependencies; standard library only.
+
+## Performance
+
+The window keeps a bounded buffer, so `push` is constant time and memory does not
+grow with the length of the stream. `peak` and `trough` are linear in the window
+size, which is the trade that keeps `push` cheap.
+
