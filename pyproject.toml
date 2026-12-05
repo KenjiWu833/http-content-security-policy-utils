@@ -1,6 +1,6 @@
 [project]
 name = "http-content-security-policy-utils"
-version = "0.1.3"
+version = "0.1.4"
 description = "Read and write Content-Security-Policy headers as directive and source-list mappings."
 requires-python = ">=3.10"
 dependencies = []
